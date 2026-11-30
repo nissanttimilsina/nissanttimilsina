@@ -15,11 +15,10 @@
 ```js
 const nishan = {
   role:      "Founder & CEO @ Lishnu Tech",
-  location:  "Nepal",
   building:  ["Lishnu HRMS", "BlueSheep Academy", "Bitaran"],
   stack:     ["JavaScript", "React", "Node.js", "PostgreSQL", "MongoDB", "Linux"],
   approach:  "Build it, deploy it, run it in production",
-  mission:   "Make Lishnu Tech the best tech company in Nepal",
+  mission:   "Make Lishnu Tech a world-class tech company",
 };
 ```
 
@@ -47,7 +46,7 @@ const nishan = {
   <tr>
     <td width="50%" valign="top">
       <h4>📦 Bitaran</h4>
-      Sales Force Automation & Distributor Management for an FMCG distributor in Nepal — orders, field sales and distribution.
+      Sales Force Automation & Distributor Management for an FMCG distributor — orders, field sales and distribution.
       <br/><br/>
       <img src="https://img.shields.io/badge/SFA%20%2B%20DMS-client%20project-0b3d91?style=flat-square" />
       <img src="https://img.shields.io/badge/repo-private-555?style=flat-square&logo=github" />
