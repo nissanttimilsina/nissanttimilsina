@@ -29,10 +29,11 @@ const nishan = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nissanttimilsina/hrms"><img src="./assets/projects/hrms.jpg" width="100%" alt="Lishnu HRMS dashboard with team tasks and leave requests" /></a>
+      <a href="https://hrms.lishnutech.com"><img src="./assets/projects/hrms.jpg" width="100%" alt="Lishnu HRMS dashboard with team tasks and leave requests" /></a>
       <h4>🧑‍💼 Lishnu HRMS</h4>
       Multi-tenant HR & payroll SaaS — employees, attendance, leave and payroll for multiple companies on one platform.
       <br/><br/>
+      <a href="https://hrms.lishnutech.com"><img src="https://img.shields.io/badge/live-hrms.lishnutech.com-00b4d8?style=flat-square" /></a>
       <a href="https://github.com/nissanttimilsina/hrms"><img src="https://img.shields.io/badge/repo-hrms-181717?style=flat-square&logo=github" /></a>
       <img src="https://img.shields.io/badge/SaaS-multi--tenant-0b3d91?style=flat-square" />
     </td>
