@@ -7,7 +7,7 @@
 
  <clipPath id="c0"><rect x="92" y="208" height="34" width="0"><animate attributeName="width" values="0.0;440.8;440.8;0.0;0.0" keyTimes="0;0.1097;0.2125;0.2281;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
  <clipPath id="c1"><rect x="92" y="208" height="34" width="0"><animate attributeName="width" values="0.0;0.0;633.6;633.6;0.0;0.0" keyTimes="0;0.2500;0.3794;0.4625;0.4781;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
- <clipPath id="c2"><rect x="92" y="208" height="34" width="0"><animate attributeName="width" values="0.0;0.0;523.4;523.4;0.0;0.0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="c2"><rect x="92" y="208" height="34" width="0"><animate attributeName="width" values="0.0;0.0;468.3;468.3;0.0;0.0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
  <clipPath id="c3"><rect x="92" y="208" height="34" width="0"><animate attributeName="width" values="0.0;0.0;385.6;385.6;0.0;0.0" keyTimes="0;0.7500;0.8287;0.9625;0.9781;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#bg)" stroke="#30363d"/>
@@ -24,15 +24,15 @@
 <rect y="213" width="11" height="24" fill="#00b4d8" opacity="0"><animate attributeName="x" values="94.0;527.9;527.9;94.0;94.0" keyTimes="0;0.1097;0.2125;0.2281;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.1097;0.2125;0.2281;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <text x="92" y="232" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e6edf3" clip-path="url(#c1)" xml:space="preserve">SaaS  ·  LMS  ·  HRMS  ·  Sales &amp; Distribution</text>
 <rect y="213" width="11" height="24" fill="#00b4d8" opacity="0"><animate attributeName="x" values="94.0;94.0;719.6;719.6;94.0;94.0" keyTimes="0;0.2500;0.3794;0.4625;0.4781;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.2500;0.3794;0.4625;0.4781;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<text x="92" y="232" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e6edf3" clip-path="url(#c2)" xml:space="preserve">Full-stack JavaScript on Linux servers</text>
-<rect y="213" width="11" height="24" fill="#00b4d8" opacity="0"><animate attributeName="x" values="94.0;94.0;609.4;609.4;94.0;94.0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="92" y="232" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e6edf3" clip-path="url(#c2)" xml:space="preserve">JavaScript and Go on Linux servers</text>
+<rect y="213" width="11" height="24" fill="#00b4d8" opacity="0"><animate attributeName="x" values="94.0;94.0;555.2;555.2;94.0;94.0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.5000;0.6069;0.7125;0.7281;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <text x="92" y="232" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e6edf3" clip-path="url(#c3)" xml:space="preserve">Ship it. Run it. Improve it.</text>
 <rect y="213" width="11" height="24" fill="#00b4d8" opacity="0"><animate attributeName="x" values="94.0;94.0;471.6;471.6;94.0;94.0" keyTimes="0;0.7500;0.8287;0.9625;0.9781;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.7500;0.8287;0.9625;0.9781;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#8b949e">
- <rect x="770" y="76" width="190" height="112" rx="10" fill="#161b22" stroke="#30363d"/>
- <text x="788" y="102"><tspan fill="#00b4d8">●</tspan> status: <tspan fill="#7ee787">shipping</tspan></text>
- <text x="788" y="128"><tspan fill="#00b4d8">●</tspan> stack: <tspan fill="#e6edf3">JS · Node</tspan></text>
- <text x="788" y="154"><tspan fill="#00b4d8">●</tspan> db: <tspan fill="#e6edf3">Postgres</tspan></text>
- <text x="788" y="176"><tspan fill="#00b4d8">●</tspan> ops: <tspan fill="#e6edf3">Linux</tspan></text>
+ <rect x="746" y="76" width="214" height="112" rx="10" fill="#161b22" stroke="#30363d"/>
+ <text x="764" y="102"><tspan fill="#00b4d8">●</tspan> status: <tspan fill="#7ee787">shipping</tspan></text>
+ <text x="764" y="128"><tspan fill="#00b4d8">●</tspan> stack: <tspan fill="#e6edf3">JS · Node · Go</tspan></text>
+ <text x="764" y="154"><tspan fill="#00b4d8">●</tspan> db: <tspan fill="#e6edf3">Postgres</tspan></text>
+ <text x="764" y="176"><tspan fill="#00b4d8">●</tspan> ops: <tspan fill="#e6edf3">Linux · Docker</tspan></text>
 </g>
 </svg>

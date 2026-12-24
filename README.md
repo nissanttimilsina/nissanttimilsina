@@ -16,7 +16,7 @@
 const nishan = {
   role:      "Founder & CEO @ Lishnu Tech",
   building:  ["Lishnu HRMS", "BlueSheep Academy", "Bitaran"],
-  stack:     ["JavaScript", "React", "Node.js", "PostgreSQL", "MongoDB", "Linux"],
+  stack:     ["JavaScript", "React", "Node.js", "Go", "PostgreSQL", "MongoDB", "Docker", "Linux"],
   approach:  "Build it, deploy it, run it in production",
   mission:   "Make Lishnu Tech a world-class tech company",
 };
@@ -29,6 +29,7 @@ const nishan = {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/nissanttimilsina/hrms"><img src="./assets/projects/hrms.jpg" width="100%" alt="Lishnu HRMS dashboard with team tasks and leave requests" /></a>
       <h4>🧑‍💼 Lishnu HRMS</h4>
       Multi-tenant HR & payroll SaaS — employees, attendance, leave and payroll for multiple companies on one platform.
       <br/><br/>
@@ -36,6 +37,7 @@ const nishan = {
       <img src="https://img.shields.io/badge/SaaS-multi--tenant-0b3d91?style=flat-square" />
     </td>
     <td width="50%" valign="top">
+      <a href="https://bluesheepacademy.com"><img src="./assets/projects/bluesheep.jpg" width="100%" alt="BlueSheep Academy home page" /></a>
       <h4>🎓 BlueSheep Academy</h4>
       A full learning management system — courses, students, teachers and an admin panel. <i>Learn. Finish. Stand Out.</i>
       <br/><br/>
@@ -45,6 +47,7 @@ const nishan = {
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="./assets/projects/bitaran.jpg" width="100%" alt="Bitaran business dashboard with sales, reps and top products" />
       <h4>📦 Bitaran</h4>
       Sales Force Automation & Distributor Management for an FMCG distributor — orders, field sales and distribution.
       <br/><br/>
@@ -52,6 +55,7 @@ const nishan = {
       <img src="https://img.shields.io/badge/repo-private-555?style=flat-square&logo=github" />
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/nissanttimilsina/restaurant-management-system"><img src="./assets/projects/restaurant.jpg" width="100%" alt="Restaurant dashboard with sales, payments and best sellers" /></a>
       <h4>🍽️ Restaurant Management System</h4>
       Restaurant operations platform — floor plans, kitchen display, inventory and billing. Built on MERN.
       <br/><br/>
@@ -61,15 +65,17 @@ const nishan = {
   </tr>
 </table>
 
+<p align="center"><sub>Screenshots show demo data.</sub></p>
+
 ---
 
 ### 🛠️ Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express&perline=6" />
+    <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express,go&perline=7" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,linux,nginx,cloudflare,git,github,vscode&perline=8" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,nginx,cloudflare,git,github,vscode&perline=9" />
   </a>
 </p>
 
